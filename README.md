@@ -1,6 +1,14 @@
 
 ------
 
+__v9.12.0 @ 2026-11-05__
+  
+  - Support for iPhone Duo.
+  - Updated the sidebar menu style.
+  - Optimized layout adaptation for app resizing in multitasking mode (iPad version).
+  
+---
+
 __v9.11.1 @ 2026-10-12__
   
   - Updated pre-setup services at app launch.
