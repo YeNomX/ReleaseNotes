@@ -1,6 +1,12 @@
 
 ------
 
+__v9.13.0 @ 2026-11-26__
+  
+  - Updated the style of several lists.
+  
+---
+
 __v9.12.0 @ 2026-11-05__
   
   - Support for iPhone Duo.
