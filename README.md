@@ -1,6 +1,12 @@
 
 ------
 
+__v9.14.0 @ 2026-12-05__
+  
+  - Updated third-party dependencies to improve stability and security.
+  
+---
+
 __v9.13.0 @ 2026-11-26__
   
   - Updated the style of several lists.
